@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/google-gemini/gemini-skills",
+  "commit": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+  "path": "skills",
+  "license": "Apache-2.0",
+  "license_scope": "repo",
+  "copyright": "Copyright Google LLC (see LICENSE)",
+  "notices": [],
+  "changes": "None: the skill folders are copied verbatim. Brokspace adds only packaging (shard.json, UPSTREAM.json, README, scripts, workflows).",
+  "skills": [
+    "gemini-api-cli",
+    "gemini-api-dev",
+    "gemini-embeddings-rag",
+    "gemini-live-api-dev",
+    "gemini-omni-flash-api",
+    "genie-4-live-world"
+  ]
+}
