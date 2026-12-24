@@ -6,7 +6,7 @@
   "license_scope": "repo",
   "copyright": "Copyright Google LLC (see LICENSE)",
   "notices": [],
-  "changes": "None: the skill folders are copied verbatim. Brokspace adds only packaging (shard.json, UPSTREAM.json, README, scripts, workflows).",
+  "changes": "Shortened the frontmatter description of gemini-api-dev, gemini-live-api-dev, gemini-omni-flash-api, genie-4-live-world to brok's 400-character limit (patches/0001-shorten-skill-descriptions.patch). Everything else in the skill folders is copied verbatim. Brokspace adds packaging (shard.json, UPSTREAM.json, README, scripts, patches, workflows).",
   "skills": [
     "gemini-api-cli",
     "gemini-api-dev",

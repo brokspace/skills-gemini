@@ -1,6 +1,6 @@
 ---
 name: gemini-live-api-dev
-description: Use this skill when building real-time, bidirectional audio/video streaming applications with Gemini Live 1 (gemini-live-1), Gemini Live Duplex 1 (gemini-live-duplex-1), and the Live Interactions API (WebRTC and WebSocket on v1beta), or BidiGenerateContent WebSocket apps with gemini-live-1, gemini-4-live (Free tier / history seeding), gemini-4-live-translate, and gemini-transcribe-live-1, or migrating legacy Live models (2.0/2.5/3.1/3.5/3.8). Covers interaction-scoped ephemeral auth tokens, WebRTC media tracks and DataChannel events, 2,000+ preset voices (default Fola), Tier 3 voice replication, thinking_level casing, VAD, async tools, reconnection, Duplex behavior tuning, pricing, rate limits, live translation, and live transcription. SDKs covered - google-genai (Python >= 3.7.0), @google/genai (TypeScript/JavaScript >= 3.7.0).
+description: "Use when building real-time bidirectional audio/video streaming apps with Gemini Live 1, Gemini Live Duplex 1 and the Live Interactions API (WebRTC, WebSocket), or BidiGenerateContent apps (gemini-4-live, live translate, transcribe), or migrating legacy Live models. Covers ephemeral tokens, voices, VAD, async tools, reconnection, pricing, rate limits. google-genai and @google/genai SDKs."
 ---
 
 # Gemini Live API Development Skill
