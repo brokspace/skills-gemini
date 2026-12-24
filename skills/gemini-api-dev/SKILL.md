@@ -1,6 +1,6 @@
 ---
 name: gemini-api-dev
-description: Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, music generation and editing, audio transcription (speech-to-text), speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.
+description: "Use when writing code that calls the Gemini API: text generation, multi-turn chat, multimodal understanding, image, video and music generation, speech-to-text, TTS, voice design and replication, streaming, background research, function calling, structured output, calibrated decisions, or migrating from generateContent. SDK usage and best practices in Python and TypeScript."
 ---
 
 # Gemini API Development Skill

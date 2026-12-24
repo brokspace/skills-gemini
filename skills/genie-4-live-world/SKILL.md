@@ -1,6 +1,6 @@
 ---
 name: genie-4-live-world
-description: Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/genie-4) over the Live Interactions API (interactions.connect via WebRTC or WebSocket), or migrating early-access raw WebRTC/WebSocket world-model prototypes to the google-genai and @google/genai SDKs. Covers ephemeral auth tokens (interactions.auth_tokens / interactions.authTokens), world_setup initialization from text and/or reference images, keyboard and action controls (user_action), mid-session prompt steering, continuous 16:9 24 fps video + 48 kHz stereo audio streaming, and session lifecycle (complete vs detach). Don't use for clip-based video generation (use gemini-omni-flash-api) or conversational voice Live API (use gemini-live-api-dev).
+description: "Use when building real-time interactive world generation apps with Genie 4 (models/genie-4) over the Live Interactions API (WebRTC or WebSocket), or migrating raw world-model prototypes to the google-genai and @google/genai SDKs. Covers ephemeral tokens, world_setup, user_action controls, prompt steering, video/audio streaming and session lifecycle. Not for clip-based video or voice Live API."
 ---
 
 # Genie 4 Interactive World Skill
