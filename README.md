@@ -37,7 +37,7 @@ Some skills call tools of their own (Python, Node, a CLI); each SKILL.md says wh
 | License | Apache-2.0, shipped unmodified: the upstream [`LICENSE`](LICENSE) at the root, which covers every skill (the upstream skill folders carry none of their own) |
 | Copyright | Copyright Google LLC (see LICENSE) |
 | Authors | The upstream authors and contributors of [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills/graphs/contributors). All credit for the skills is theirs. |
-| Changes | None. The skill folders are byte-for-byte copies of the pinned commit (Apache-2.0 section 4(b)); `scripts/check.sh` fails if they drift. Brokspace adds only the packaging: `shard.json`, `UPSTREAM.json`, this README, `scripts/` and `.github/`, under the MIT license in [`LICENSE-BROKSPACE`](LICENSE-BROKSPACE). |
+| Changes | Modified by Brokspace (Apache-2.0 section 4(b)): the frontmatter `description` of `skills/gemini-api-dev/SKILL.md`, `skills/gemini-live-api-dev/SKILL.md`, `skills/gemini-omni-flash-api/SKILL.md`, `skills/genie-4-live-world/SKILL.md` is shortened to brok's 400-character limit, keeping its meaning and trigger words; the exact diff is [`patches/0001-shorten-skill-descriptions.patch`](patches/0001-shorten-skill-descriptions.patch). Everything else in the skill folders is a byte-for-byte copy of the pinned commit; `scripts/check.sh` fails if they drift. Brokspace adds only the packaging: `shard.json`, `UPSTREAM.json`, this README, `scripts/` and `.github/`, under the MIT license in [`LICENSE-BROKSPACE`](LICENSE-BROKSPACE). |
 
 Names such as Anthropic, Claude, OpenAI, Codex, Google and Gemini are trademarks of their owners and are used here
 only to say where the skills come from.

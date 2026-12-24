@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/brokspace/brok-sdk/main/shard.schema.json",
   "name": "skills-gemini",
-  "version": "0.1.0",
-  "description": "Community import: Gemini API skills from google-gemini/gemini-skills, unmodified (Apache-2.0). Not affiliated with or endorsed by Google",
+  "version": "0.1.1",
+  "description": "Community import: Gemini API skills from google-gemini/gemini-skills, descriptions shortened (Apache-2.0). Not affiliated with or endorsed by Google",
   "authors": [
     "Google LLC (upstream authors)",
     "Brokspace contributors (packaging)"
